@@ -1,1 +1,1 @@
-marvellousdisi-commits-GitHub.io
+marvellousdisi-commits.GitHub.io
